@@ -1,2 +1,5 @@
-# Sort-a-list
-This Python program finds the sum of the first n natural numbers.
+numbers = [5, 2, 8, 1, 9]
+
+numbers.sort()
+
+print("Sorted list:", numbers)
